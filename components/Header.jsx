@@ -58,7 +58,7 @@ export default function Header() {
       case "presentation":
         return "Présentation";
       case "expertise":
-        return "Expertises";
+        return "Domaines d’intervention";
       case "contact":
         return "Contact";
       default:
@@ -119,7 +119,7 @@ export default function Header() {
               onClick={() => scrollToSection("expertise")}
               className={`nav-link ${activeSection === "expertise" ? "active" : ""}`}
             >
-              expertises
+              domaines d’intervention
             </button>
 
             <button

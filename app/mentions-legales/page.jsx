@@ -1,6 +1,6 @@
 const title = "Mentions légales – Claire-Lise Gaudelet, avocate à Paris";
 const description =
-  "Mentions légales de Claire-Lise Gaudelet, avocate au Barreau de Paris : éditrice, coordonnées, informations légales, hébergeur et propriété intellectuelle.";
+  "Mentions légales de Claire-Lise Gaudelet, avocate au Barreau de Paris : éditrice, coordonnées, informations légales, médiation de la consommation, hébergeur et propriété intellectuelle.";
 
 export const metadata = {
   title,
@@ -50,6 +50,13 @@ export default function MentionsLegales() {
           <p>Entreprise individuelle</p>
           <p>Siret n° 847 902 640 00048</p>
           <p>TVA intracommunautaire n° FR11847902640</p>
+        </div>
+
+        <div className="legal-section">
+          <h2>Médiateur·ice de la consommation de la profession d’avocat·e</h2>
+          <p>Sandy Werey</p>
+          <p>Email : <a href="mailto:mediateur@mediateur-consommation-avocat.fr">mediateur@mediateur-consommation-avocat.fr</a></p>
+          <p>Adresse : 80 boulevard Haussmann – 75008 Paris</p>
         </div>
 
         <div className="legal-section">

@@ -67,7 +67,7 @@ export default function Home() {
           <h3 className="presentation-subtitle">Parcours</h3>
 
           <p className="presentation-row">
-            Avocate au Barreau de Paris depuis 2019, j'ai exercé au sein de différents cabinets d'affaires parisiens et service juridique d'une agence artistique spécialisée dans la représentation d'auteur·ice·s (scénaristes et réalisateur·ice·s) et d'artistes-interprètes. La variété de mes expériences professionnelles m'a permis de développer, outre une réelle agilité et une grande capacité d'adaptation, des compétences approfondies en droit de la propriété intellectuelle – avec une expertise particulière en droit d'auteur dans le secteur du cinéma et de l'audiovisuel – et en droit de la presse, tant en conseil qu'en précontentieux et contentieux.
+            Avocate au Barreau de Paris depuis 2019, j'ai exercé au sein de différents cabinets d'affaires parisiens et service juridique d'une agence artistique spécialisée dans la représentation d'auteur·ice·s (scénaristes et réalisateur·ice·s) et d'artistes-interprètes. La variété de mes expériences professionnelles m'a permis de développer, outre une réelle agilité et une grande capacité d'adaptation, des compétences approfondies en droit de la propriété intellectuelle – notamment en droit d'auteur dans le secteur du cinéma et de l'audiovisuel – et en droit de la presse, tant en conseil qu'en précontentieux et contentieux.
           </p>
         </section>
 
@@ -85,7 +85,7 @@ export default function Home() {
 
       <section id="expertise" className="section expertise-section">
         <div className="section-title-block reveal-soft">
-          <h2 className="page-title">Expertises</h2>
+          <h2 className="page-title">Domaines d’intervention</h2>
         </div>
 
         <div className="reveal-soft">

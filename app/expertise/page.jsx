@@ -71,7 +71,7 @@ export default function ExpertisePage() {
   return (
     <main className="page">
       <section className="page-intro">
-        <h1 className="page-title">Expertises</h1>
+        <h1 className="page-title">Domaines d’intervention</h1>
       </section>
 
       <section className="expertise-grid-2x2 reveal-soft">
